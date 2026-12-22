@@ -7,4 +7,13 @@ export type Member = {
   github: string;
 };
 
-export const members: Member[] = [];
+export const members: Member[] = [
+  {
+    id: "alfrzimhmd",
+    name: "alfrzimhmd",
+    role: "Fullstack Developer",
+    bio: "Suka bikin project web dan otomatisasi.",
+    avatar: "/avatars/alfrzimhmd.png",
+    github: "https://github.com/alfrzimhmd",
+  },
+];
