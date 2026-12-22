@@ -103,8 +103,9 @@ We follow a branch-based workflow to keep development organized:
 
 This workflow helps maintain code quality, collaboration, and a clean project history.
 
----
-
+## 🙏 Acknowledgements
+Thanks to all team members for their contributions.
+--- 
 <p align="center">
   Built with ❤️ by the Dev Team
 </p>
